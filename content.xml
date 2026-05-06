@@ -1,0 +1,661 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605060811043CYMTB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506081104JFIWNB</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>MI MIRADA, MI VOZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777655246581</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c555e299-876c-4fb9-af84-da1577074e07</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡Bienvenidos a bordo!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Bienvenidos a bordo!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¡Bienvenidos a bordo!</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c555e299-876c-4fb9-af84-da1577074e07</odePageId>
+      <odeBlockId>block-1777303678363-ur1wuccd7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c555e299-876c-4fb9-af84-da1577074e07</odePageId>
+          <odeBlockId>block-1777303678363-ur1wuccd7</odeBlockId>
+          <odeIdeviceId>idevice-1777303678359-1gk1rr0lk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><em>¡Bienvenidos a nuestra gran aventura: "Mi mirada, mi voz"!</em><br /><em>¡Hola a todos y todas!</em></p>
+<p>En esta clase somos un equipo y sabemos que comunicarnos es un superpoder. A veces, para usar ese superpoder, necesitamos herramientas especiales, ¡como si fuéramos astronautas o científicos!</p>
+<p>En este proyecto, todos vamos a <strong>trabajar juntos para conseguir dos retos increíbles:</strong></p>
+<p><strong>Nuestra mirada tiene magia:</strong> Vamos a aprender cómo nuestros ojos pueden mover un ordenador y convertirse en nuestra voz. Si te cuesta mover tus manos o hablar, ¡no te preocupes! Tus ojos serán los capitanes de este viaje.<br /><strong>Unidos somos mejores: </strong>Todos vamos a aprender a escucharnos y a entendernos de formas diferentes: con gestos, con dibujos (pictogramas) y con la mirada. Porque en nuestra clase, todas las voces cuentan.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777303678359-1gk1rr0lk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><em>¡Bienvenidos a nuestra gran aventura: \"Mi mirada, mi voz\"!</em><br /><em>¡Hola a todos y todas!</em></p>\n<p>En esta clase somos un equipo y sabemos que comunicarnos es un superpoder. A veces, para usar ese superpoder, necesitamos herramientas especiales, ¡como si fuéramos astronautas o científicos!</p>\n<p>En este proyecto, todos vamos a <strong>trabajar juntos para conseguir dos retos increíbles:</strong></p>\n<p><strong>Nuestra mirada tiene magia:</strong> Vamos a aprender cómo nuestros ojos pueden mover un ordenador y convertirse en nuestra voz. Si te cuesta mover tus manos o hablar, ¡no te preocupes! Tus ojos serán los capitanes de este viaje.<br /><strong>Unidos somos mejores: </strong>Todos vamos a aprender a escucharnos y a entendernos de formas diferentes: con gestos, con dibujos (pictogramas) y con la mirada. Porque en nuestra clase, todas las voces cuentan.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304899147-8abobbe9p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica para padres y familias.</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica para padres y familias.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica para padres y familias.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304899147-8abobbe9p</odePageId>
+      <odeBlockId>block-1777388151344-lctla7fql</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304899147-8abobbe9p</odePageId>
+          <odeBlockId>block-1777388151344-lctla7fql</odeBlockId>
+          <odeIdeviceId>idevice-1777388151337-ijoj5n6fr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>   Esta sección está dirigida a los docentes y familias para explicar cómo se organiza el aprendizaje en "Mi mirada, mi voz".</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-28 a las 17.01.03.png" width="1408" height="658" alt="" /></p>
+<p><strong>Nota para el profesorado:</strong> La resolución de problemas técnicos se basa en un protocolo de redundancia. Si el hardware falla, se activará el Plan de Contingencia Analógico mediante el uso del Cuadro de Etran, garantizando que el alumno nunca pierda su derecho a la comunicación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777388151337-ijoj5n6fr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>   Esta sección está dirigida a los docentes y familias para explicar cómo se organiza el aprendizaje en \"Mi mirada, mi voz\".</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-04-28 a las 17.01.03.png\" width=\"1408\" height=\"658\" alt=\"\" /></p>\n<p><strong>Nota para el profesorado:</strong> La resolución de problemas técnicos se basa en un protocolo de redundancia. Si el hardware falla, se activará el Plan de Contingencia Analógico mediante el uso del Cuadro de Etran, garantizando que el alumno nunca pierda su derecho a la comunicación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304916722-6g5c52j3a</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Navega con seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Navega con seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304916722-6g5c52j3a</odePageId>
+      <odeBlockId>block-1777390412858-84s51psds</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304916722-6g5c52j3a</odePageId>
+          <odeBlockId>block-1777390412858-84s51psds</odeBlockId>
+          <odeIdeviceId>idevice-1777390412855-gwhm3ewlq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En nuestro proyecto usamos cámaras que leen vuestros ojos. Esto es algo mágico, pero también muy privado. Por eso, tenemos <strong>3 reglas de oro:</strong></p>
+<p><strong>Regla 1:</strong> Mi cara es solo mía. Las fotos y vídeos que hagamos con el Irisbond solo los veremos en clase para aprender. No los subiremos a sitios donde gente desconocida pueda verlos.<br /><strong>Regla 2:</strong> El secreto de la llave. Para entrar a nuestro programa, tenemos una contraseña. Es como la llave de un tesoro: ¡no se la cuentes a nadie!<br /><strong>Regla 3:</strong> Si dudas, avisa. Si sale algo en la pantalla que no conoces o te da miedo, avisa al maestro. ¡Estamos en equipo!</p>
+<p><img src="{{context_path}}/content/resources/USO SEGURO DE LAS REDES SOCIALES.pdf" alt="" /></p>
+<figure class="exe-figure position-center">
+<div class="figcaption header"><iframe width="100" height="600" style="width: 100%; height: 600px; border: 1px solid #ccc;" src="{{context_path}}/content/resources/USO SEGURO DE LAS REDES SOCIALES.pdf" data-mce-pdf="true"></iframe></div>
+<img src="{{context_path}}/content/resources/USO SEGURO DE LAS REDES SOCIALES.pdf" alt="" /></figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777390412855-gwhm3ewlq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En nuestro proyecto usamos cámaras que leen vuestros ojos. Esto es algo mágico, pero también muy privado. Por eso, tenemos <strong>3 reglas de oro:</strong></p>\n<p><strong>Regla 1:</strong> Mi cara es solo mía. Las fotos y vídeos que hagamos con el Irisbond solo los veremos en clase para aprender. No los subiremos a sitios donde gente desconocida pueda verlos.<br /><strong>Regla 2:</strong> El secreto de la llave. Para entrar a nuestro programa, tenemos una contraseña. Es como la llave de un tesoro: ¡no se la cuentes a nadie!<br /><strong>Regla 3:</strong> Si dudas, avisa. Si sale algo en la pantalla que no conoces o te da miedo, avisa al maestro. ¡Estamos en equipo!</p>\n<p><img src=\"{{context_path}}/content/resources/USO SEGURO DE LAS REDES SOCIALES.pdf\" alt=\"\" /></p>\n<figure class=\"exe-figure position-center\">\n<div class=\"figcaption header\"><iframe width=\"100\" height=\"600\" style=\"width: 100%; height: 600px; border: 1px solid #ccc;\" src=\"{{context_path}}/content/resources/USO SEGURO DE LAS REDES SOCIALES.pdf\" data-mce-pdf=\"true\"></iframe></div>\n<img src=\"{{context_path}}/content/resources/USO SEGURO DE LAS REDES SOCIALES.pdf\" alt=\"\" /></figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304930380-zfd9aucs5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro reto final.</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro reto final.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Nuestro reto final.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304930380-zfd9aucs5</odePageId>
+      <odeBlockId>block-1777389817170-ulgmog2kq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>sport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304930380-zfd9aucs5</odePageId>
+          <odeBlockId>block-1777389817170-ulgmog2kq</odeBlockId>
+          <odeIdeviceId>idevice-1777389817166-1uy43sc0l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Sabéis cuál es el final de nuestro viaje? ¡Vamos a crear nuestro propio Cuento Digital Interactivo!</p>
+<p>No usaremos las manos para escribirlo, ¡usaremos la fuerza de nuestra mirada!</p>
+<p><strong>¿Cómo lo vamos a hacer?</strong></p>
+<p><br /><strong>Elegir los personajes:</strong> Con el programa Mind Express, seleccionaremos a los protagonistas de nuestra historia usando pictogramas.</p>
+<p><br /><strong>Ponerle voz: </strong>Grabaremos o elegiremos los sonidos y las palabras de nuestro cuento.</p>
+<p><br /><strong>El gran estreno:</strong> Presentaremos el cuento en la pizarra digital de la clase para que todos los compañeros puedan disfrutarlo.</p>
+<p><br /><strong>Tu misión:</strong> Al final del trimestre, habrás creado una historia donde tú eres el autor y tu mirada es la pluma. ¡Estamos deseando ver qué aventuras inventas!</p>
+<p><em><img src="{{context_path}}/content/resources/cuento.jpg" width="1408" height="939" alt="" />Imagen de ORIENTACIÓN ANDUJAR</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777389817166-1uy43sc0l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Sabéis cuál es el final de nuestro viaje? ¡Vamos a crear nuestro propio Cuento Digital Interactivo!</p>\n<p>No usaremos las manos para escribirlo, ¡usaremos la fuerza de nuestra mirada!</p>\n<p><strong>¿Cómo lo vamos a hacer?</strong></p>\n<p><br /><strong>Elegir los personajes:</strong> Con el programa Mind Express, seleccionaremos a los protagonistas de nuestra historia usando pictogramas.</p>\n<p><br /><strong>Ponerle voz: </strong>Grabaremos o elegiremos los sonidos y las palabras de nuestro cuento.</p>\n<p><br /><strong>El gran estreno:</strong> Presentaremos el cuento en la pizarra digital de la clase para que todos los compañeros puedan disfrutarlo.</p>\n<p><br /><strong>Tu misión:</strong> Al final del trimestre, habrás creado una historia donde tú eres el autor y tu mirada es la pluma. ¡Estamos deseando ver qué aventuras inventas!</p>\n<p><em><img src=\"{{context_path}}/content/resources/cuento.jpg\" width=\"1408\" height=\"939\" alt=\"\" />Imagen de ORIENTACIÓN ANDUJAR</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304940911-ebao6f7j7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Cofres del tesoro digitales.</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cofres del tesoro digitales.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304940911-ebao6f7j7</odePageId>
+      <odeBlockId>block-1777655254921-6y6rkbcdn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304940911-ebao6f7j7</odePageId>
+          <odeBlockId>block-1777655254921-6y6rkbcdn</odeBlockId>
+          <odeIdeviceId>idevice-1777655254918-7zewhwlrt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Hola, equipo! En este rincón hemos guardado las llaves maestras para que nuestra comunicación no se detenga nunca.</p>
+<p><strong>Zona de Profesores y Familias (Coordinación)</strong><br />Para que el aprendizaje de nuestro alumno sea un éxito, necesitamos estar conectados. He diseñado estos dos espacios de trabajo colaborativo:</p>
+<p><strong title="">1. Conexión Escuela-Hogar (Symbaloo Docente) </strong><a href="https://www.symbaloo.com/shared/AAAABoCY8kEAA42ADtGtOw==" target="_blank" rel="noopener"><em>VER AQUÍ.</em></a><br />Este tablero recoge las herramientas y programas que el alumno utiliza habitualmente en su entorno familiar.</p>
+<p><strong>Objetivo: </strong>Que los docentes de referencia conozcan el software de casa para dar continuidad a las tareas.<br /><strong>Contenido:</strong> Acceso a configuraciones de Mind Express, juegos de causa-efecto específicos y recursos de autonomía.</p>
+<p><br /><strong>2. Muro de Ideas y Recursos (Padlet Colaborativo) </strong><em><a href="https://padlet.com/alexecgu/ceip-el-sol-fi23teqvmyf2qlzt" title="">VER AQUÍ.</a></em><br />Este es nuestro espacio para "pensar juntos". El profesorado del centro puede usar este Padlet para:</p>
+<p><strong>Comunicación Interna:</strong> Compartir avances o dudas sobre el uso del Irisbond.<br />Banco de Materiales: Encontrarás una sección especial para Alumnado con Necesidades Especiales donde colgaremos materiales adaptados, plantillas de pictogramas y recursos de ARASAAC listos para usar.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777655254918-7zewhwlrt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Hola, equipo! En este rincón hemos guardado las llaves maestras para que nuestra comunicación no se detenga nunca.</p>\n<p><strong>Zona de Profesores y Familias (Coordinación)</strong><br />Para que el aprendizaje de nuestro alumno sea un éxito, necesitamos estar conectados. He diseñado estos dos espacios de trabajo colaborativo:</p>\n<p><strong title=\"\">1. Conexión Escuela-Hogar (Symbaloo Docente) </strong><a href=\"https://www.symbaloo.com/shared/AAAABoCY8kEAA42ADtGtOw==\" target=\"_blank\" rel=\"noopener\"><em>VER AQUÍ.</em></a><br />Este tablero recoge las herramientas y programas que el alumno utiliza habitualmente en su entorno familiar.</p>\n<p><strong>Objetivo: </strong>Que los docentes de referencia conozcan el software de casa para dar continuidad a las tareas.<br /><strong>Contenido:</strong> Acceso a configuraciones de Mind Express, juegos de causa-efecto específicos y recursos de autonomía.</p>\n<p><br /><strong>2. Muro de Ideas y Recursos (Padlet Colaborativo) </strong><em><a href=\"https://padlet.com/alexecgu/ceip-el-sol-fi23teqvmyf2qlzt\" title=\"\">VER AQUÍ.</a></em><br />Este es nuestro espacio para \"pensar juntos\". El profesorado del centro puede usar este Padlet para:</p>\n<p><strong>Comunicación Interna:</strong> Compartir avances o dudas sobre el uso del Irisbond.<br />Banco de Materiales: Encontrarás una sección especial para Alumnado con Necesidades Especiales donde colgaremos materiales adaptados, plantillas de pictogramas y recursos de ARASAAC listos para usar.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304952862-ayubgpi0i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nuestro mapa del viaje.</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nuestro mapa del viaje.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304952862-ayubgpi0i</odePageId>
+      <odeBlockId>block-1777704620765-uckbl7xwx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304952862-ayubgpi0i</odePageId>
+          <odeBlockId>block-1777704620765-uckbl7xwx</odeBlockId>
+          <odeIdeviceId>idevice-1777704620756-ewbsy1gac</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para que el proyecto <em>"Mi mirada, mi voz"</em> funcione con éxito, el equipo docente y la familia necesitamos una hoja de ruta clara. Este mapa mental es nuestro "centro de mando" para organizar los espacios, los tiempos y, sobre todo, para saber cómo actuar ante cualquier imprevisto técnico o personal.</p>
+<p>Puntos clave de nuestra organización:</p>
+<p><br /><strong>Tareas de secuenciación:</strong> El proyecto se divide en tres fases: entrenamiento visual (semanas 1-3), alfabetización con pictogramas (semanas 4-7) y participación social con el reto final (semanas 8-12).<br />Espacios y contextos: Coordinamos el trabajo específico en el aula de AL con la aplicación práctica en el aula ordinaria y la continuidad en el hogar.</p>
+<p><br /><strong>Agrupamientos colaborativos:</strong> Fomentamos el aprendizaje entre iguales mediante la figura del "compañero-tutor", además de las sesiones individuales y la participación en gran grupo.<br />Recursos técnicos y accesibilidad: Gestión del hardware (Irisbond y brazo articulado) y software especializado (Mind Express 5) con perfiles adaptados.</p>
+<p><br /><strong>Uso saludable y sostenible:</strong> Aplicación de pautas de ergonomía y descansos visuales programados cada 15 minutos para evitar la fatiga.</p>
+<p><br /><strong>Gestión de la incertidumbre:</strong> Protocolo de "Plan B" mediante el uso del Cuadro de Etran (baja tecnología) para garantizar la comunicación si el sistema digital falla.<br /> <br /></p>
+<p>🔗 PULSA <a href="https://www.mindomo.com/es/mindmap/19ea87d5b0be4be6a1b27015f6f6d3b9" target="_blank" title="" rel="noopener">AQUÍ</a> PARA ACCEDER AL MAPA MENTAL COMPLETO (MINDOMO</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777704620756-ewbsy1gac","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para que el proyecto <em>\"Mi mirada, mi voz\"</em> funcione con éxito, el equipo docente y la familia necesitamos una hoja de ruta clara. Este mapa mental es nuestro \"centro de mando\" para organizar los espacios, los tiempos y, sobre todo, para saber cómo actuar ante cualquier imprevisto técnico o personal.</p>\n<p>Puntos clave de nuestra organización:</p>\n<p><br /><strong>Tareas de secuenciación:</strong> El proyecto se divide en tres fases: entrenamiento visual (semanas 1-3), alfabetización con pictogramas (semanas 4-7) y participación social con el reto final (semanas 8-12).<br />Espacios y contextos: Coordinamos el trabajo específico en el aula de AL con la aplicación práctica en el aula ordinaria y la continuidad en el hogar.</p>\n<p><br /><strong>Agrupamientos colaborativos:</strong> Fomentamos el aprendizaje entre iguales mediante la figura del \"compañero-tutor\", además de las sesiones individuales y la participación en gran grupo.<br />Recursos técnicos y accesibilidad: Gestión del hardware (Irisbond y brazo articulado) y software especializado (Mind Express 5) con perfiles adaptados.</p>\n<p><br /><strong>Uso saludable y sostenible:</strong> Aplicación de pautas de ergonomía y descansos visuales programados cada 15 minutos para evitar la fatiga.</p>\n<p><br /><strong>Gestión de la incertidumbre:</strong> Protocolo de \"Plan B\" mediante el uso del Cuadro de Etran (baja tecnología) para garantizar la comunicación si el sistema digital falla.<br /> <br /></p>\n<p>🔗 PULSA <a href=\"https://www.mindomo.com/es/mindmap/19ea87d5b0be4be6a1b27015f6f6d3b9\" target=\"_blank\" title=\"\" rel=\"noopener\">AQUÍ</a> PARA ACCEDER AL MAPA MENTAL COMPLETO (MINDOMO</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304958669-ctojk83m9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Cómo lo hemos hecho?</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Cómo lo hemos hecho?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304958669-ctojk83m9</odePageId>
+      <odeBlockId>block-1777713181187-j7l34rub7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>ask</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304958669-ctojk83m9</odePageId>
+          <odeBlockId>block-1777713181187-j7l34rub7</odeBlockId>
+          <odeIdeviceId>idevice-1777713181174-9tnsyjqwi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Llegamos al final de la misión! Ahora te toca a ti decirnos cómo te has sentido. Tu opinión es la más importante de todas.</p>
+<p><strong>1. Mi Diana Mágica</strong></p>
+<p><br />Mira este dibujo. Vamos a poner un punto en cada parte:</p>
+<p>Si el punto está en el centro: ¡Me ha encantado y me ha salido genial!<br />Si el punto está fuera: ¡Me ha costado un poquito o estaba cansado!<br /><br /></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-04-18 a las 16.29.34.png" width="810" height="876" alt="" /></p>
+<p><strong>2. Mi buzón de mensajes</strong><br />Aquí el maestro y tu familia escribiremos las cosas increíbles que has dicho con tu mirada.</p>
+<p>¿Te acuerdas cuando pediste jugar tú solo?<br />¿Te acuerdas cuando nos diste los buenos días con tu "voz digital"? ¡Todo eso lo guardamos en nuestro Anecdotario para no olvidarlo nunca!<br /> <br /><strong>3. Para el maestro (Zona Técnica)</strong><br /></p>
+<p><strong>Seguimiento del progreso:</strong> Se adjunta la Lista de Cotejo para evaluar la precisión técnica del acceso ocular (fijación, selección y postura) y el Anecdotario de registros espontáneos.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-02 a las 11.16.49.png" width="632" height="720" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777713181174-9tnsyjqwi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Llegamos al final de la misión! Ahora te toca a ti decirnos cómo te has sentido. Tu opinión es la más importante de todas.</p>\n<p><strong>1. Mi Diana Mágica</strong></p>\n<p><br />Mira este dibujo. Vamos a poner un punto en cada parte:</p>\n<p>Si el punto está en el centro: ¡Me ha encantado y me ha salido genial!<br />Si el punto está fuera: ¡Me ha costado un poquito o estaba cansado!<br /><br /></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-04-18 a las 16.29.34.png\" width=\"810\" height=\"876\" alt=\"\" /></p>\n<p><strong>2. Mi buzón de mensajes</strong><br />Aquí el maestro y tu familia escribiremos las cosas increíbles que has dicho con tu mirada.</p>\n<p>¿Te acuerdas cuando pediste jugar tú solo?<br />¿Te acuerdas cuando nos diste los buenos días con tu \"voz digital\"? ¡Todo eso lo guardamos en nuestro Anecdotario para no olvidarlo nunca!<br /> <br /><strong>3. Para el maestro (Zona Técnica)</strong><br /></p>\n<p><strong>Seguimiento del progreso:</strong> Se adjunta la Lista de Cotejo para evaluar la precisión técnica del acceso ocular (fijación, selección y postura) y el Anecdotario de registros espontáneos.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-05-02 a las 11.16.49.png\" width=\"632\" height=\"720\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777304966897-fvq8lgcsf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y descargas.</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y descargas.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777304966897-fvq8lgcsf</odePageId>
+      <odeBlockId>block-1777713934744-rw6147y84</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304966897-fvq8lgcsf</odePageId>
+          <odeBlockId>block-1777713934744-rw6147y84</odeBlockId>
+          <odeIdeviceId>idevice-1777713934743-ijbal8gcv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría y Propiedad Intelectual</strong></p>
+<p><br /><strong>Autor:</strong> Alejandro Rafael Écija Guzmán<br /><strong>Perfil profesional:</strong> Maestro de Audición y Lenguaje CEIP EL FARO<br /><strong>Proyecto:</strong> Situación de Aprendizaje "Mi mirada, mi voz" - Adaptación para acceso ocular.<br /><strong>Descripción del Recurso: </strong>Este material ha sido creado como Producto Final para el curso de Competencia Digital Docente (Nivel B2). Su objetivo es proporcionar un marco de trabajo inclusivo para alumnado con grandes necesidades de apoyo comunicativo mediante el uso de periféricos de seguimiento ocular.</p>
+<p><strong>Licencia de Uso</strong><br />Este recurso está sujeto a una licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual (CC BY-NC-SA 4.0).</p>
+<p><strong>Puedes: </strong>Compartir, copiar y redestribuir el material en cualquier medio o formato.<br /><strong>Debes: </strong>Citar la autoría y mantener la misma licencia si realizas cambios.<br /><strong>No puedes:</strong> Usar este material con fines comerciales.<br /><strong>Fuentes de Recursos </strong>(Atribución)<br /><strong>Pictogramas: </strong>Sergio Palao / ARASAAC (CC BY-NC-SA).<br /><strong>Hardware y Software:</strong> Irisbond Duo y Mind Express 5 (Jabbla).<br /><strong>Herramientas digitales: </strong>Mindomo, Symbaloo, Padlet y eXeLearning 3.<br /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777713934743-ijbal8gcv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría y Propiedad Intelectual</strong></p>\n<p><br /><strong>Autor:</strong> Alejandro Rafael Écija Guzmán<br /><strong>Perfil profesional:</strong> Maestro de Audición y Lenguaje CEIP EL FARO<br /><strong>Proyecto:</strong> Situación de Aprendizaje \"Mi mirada, mi voz\" - Adaptación para acceso ocular.<br /><strong>Descripción del Recurso: </strong>Este material ha sido creado como Producto Final para el curso de Competencia Digital Docente (Nivel B2). Su objetivo es proporcionar un marco de trabajo inclusivo para alumnado con grandes necesidades de apoyo comunicativo mediante el uso de periféricos de seguimiento ocular.</p>\n<p><strong>Licencia de Uso</strong><br />Este recurso está sujeto a una licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual (CC BY-NC-SA 4.0).</p>\n<p><strong>Puedes: </strong>Compartir, copiar y redestribuir el material en cualquier medio o formato.<br /><strong>Debes: </strong>Citar la autoría y mantener la misma licencia si realizas cambios.<br /><strong>No puedes:</strong> Usar este material con fines comerciales.<br /><strong>Fuentes de Recursos </strong>(Atribución)<br /><strong>Pictogramas: </strong>Sergio Palao / ARASAAC (CC BY-NC-SA).<br /><strong>Hardware y Software:</strong> Irisbond Duo y Mind Express 5 (Jabbla).<br /><strong>Herramientas digitales: </strong>Mindomo, Symbaloo, Padlet y eXeLearning 3.<br /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777304966897-fvq8lgcsf</odePageId>
+      <odeBlockId>block-1777961492379-hsnoa0bky</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777304966897-fvq8lgcsf</odePageId>
+          <odeBlockId>block-1777961492379-hsnoa0bky</odeBlockId>
+          <odeIdeviceId>idevice-1777961492373-kauk0ekmd</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">MI MIRADA, MI VOZ</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
